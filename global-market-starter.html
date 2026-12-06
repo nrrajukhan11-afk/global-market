@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Global Market — একটি আন্তর্জাতিক অনলাইন মার্কেটপ্লেস।">
+  <title>Global Market | Buy & Sell Worldwide</title>
+  <style>
+    :root{--ink:#172033;--muted:#667085;--brand:#175cd3;--bg:#f5f7fb;--line:#e5eaf2}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink);background:var(--bg)}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+    .wrap{max-width:1080px;margin:auto;padding:0 18px}
+    .nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .logo{font-size:21px;font-weight:800;color:var(--brand);letter-spacing:-.5px}
+    .navlinks{display:flex;gap:16px;align-items:center}.navlinks a{color:var(--ink);text-decoration:none;font-size:14px}
+    .btn{border:0;border-radius:10px;padding:11px 16px;background:var(--brand);color:white;font-weight:700;cursor:pointer}
+    .btn.light{background:#eef4ff;color:var(--brand)}
+    .hero{padding:54px 0 38px;background:linear-gradient(120deg,#eaf2ff,#f7f9ff)}
+    .hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:0 0 14px;max-width:680px}
+    .hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:620px;margin:0 0 22px}
+    .search{display:flex;gap:8px;max-width:620px;background:#fff;padding:7px;border:1px solid var(--line);border-radius:14px}
+    .search input{flex:1;min-width:0;border:0;outline:0;padding:10px;font-size:15px}
+    main{padding:32px 0 54px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+    h2{font-size:24px;margin:0}.hint{color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    .photo{height:150px;display:grid;place-items:center;background:#edf2f8;font-size:54px}
+    .info{padding:14px}.info h3{font-size:16px;margin:0 0 6px}.price{font-weight:800;color:var(--brand);margin:8px 0}
+    .tag{font-size:12px;color:var(--muted)}.actions{display:flex;gap:8px;margin-top:12px}.actions button{flex:1}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
+    .step{padding:18px;background:#fff;border:1px solid var(--line);border-radius:14px}.step b{display:block;margin-bottom:6px}
+    footer{background:#101828;color:#d0d5dd;padding:24px 0;font-size:13px}
+    @media(max-width:700px){.navlinks a{display:none}.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}.hero{padding:38px 0 30px}}
+    @media(max-width:420px){.grid{grid-template-columns:1fr}.photo{height:130px}.nav{height:60px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">🌐 Global Market</div>
+  <nav class="navlinks"><a href="#products">পণ্য</a><a href="#how">কীভাবে কাজ করে</a><button class="btn light" onclick="alert('অ্যাকাউন্ট তৈরি করার সুবিধা পরবর্তী ধাপে যোগ করা হবে।')">লগইন / যোগ দিন</button></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+  <h1>সারা বিশ্বের কেনাবেচা, এক জায়গায়</h1>
+  <p>পণ্য খুঁজুন, আপনার পণ্য দেখান, আর নতুন ক্রেতার সঙ্গে পরিচিত হোন। Global Market-এর প্রথম নমুনা ওয়েবসাইটে স্বাগতম।</p>
+  <div class="search"><input id="search" type="search" placeholder="পণ্যের নাম লিখে খুঁজুন..." aria-label="পণ্য খুঁজুন"><button class="btn" onclick="filterProducts()">খুঁজুন</button></div>
+</div></section>
+<main class="wrap">
+  <div class="section-head" id="products"><div><h2>জনপ্রিয় পণ্য</h2><div class="hint">এগুলো শুধু নমুনা পণ্য—এখনও কেনাবেচা চালু হয়নি</div></div><button class="btn light" onclick="alert('বিক্রেতার অ্যাকাউন্ট ও পণ্য আপলোড পরবর্তী ধাপে তৈরি হবে।')">পণ্য বিক্রি করুন</button></div>
+  <div class="grid" id="productGrid">
+    <article class="card" data-name="স্মার্টফোন smartphone"><div class="photo">📱</div><div class="info"><h3>স্মার্টফোন</h3><div class="tag">ইলেকট্রনিক্স · নমুনা</div><div class="price">দাম পরে নির্ধারিত হবে</div><button class="btn light" onclick="alert('অর্ডার ব্যবস্থা পরবর্তী ধাপে যোগ করা হবে।')">বিস্তারিত</button></div></article>
+    <article class="card" data-name="ব্যাকপ্যাক backpack"><div class="photo">🎒</div><div class="info"><h3>ব্যাকপ্যাক</h3><div class="tag">ফ্যাশন · নমুনা</div><div class="price">দাম পরে নির্ধারিত হবে</div><button class="btn light" onclick="alert('অর্ডার ব্যবস্থা পরবর্তী ধাপে যোগ করা হবে।')">বিস্তারিত</button></div></article>
+    <article class="card" data-name="ঘড়ি watch"><div class="photo">⌚</div><div class="info"><h3>হাতঘড়ি</h3><div class="tag">অ্যাক্সেসরিজ · নমুনা</div><div class="price">দাম পরে নির্ধারিত হবে</div><button class="btn light" onclick="alert('অর্ডার ব্যবস্থা পরবর্তী ধাপে যোগ করা হবে।')">বিস্তারিত</button></div></article>
+  </div>
+  <section id="how" class="steps">
+    <div class="step"><b>🛍️ ক্রেতা</b><span class="hint">পণ্য খুঁজে দেখবেন এবং অর্ডার করতে পারবেন—ফিচারটি পরে চালু হবে।</span></div>
+    <div class="step"><b>🏪 বিক্রেতা</b><span class="hint">দোকান খুলে পণ্য যোগ করতে পারবেন—ফিচারটি পরে চালু হবে।</span></div>
+    <div class="step"><b>🌍 আন্তর্জাতিক</b><span class="hint">ভাষা, মুদ্রা ও দেশের সুবিধা ধাপে ধাপে যোগ হবে।</span></div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Global Market · প্রাথমিক ডেমো · নিরাপদ কেনাবেচার ব্যবস্থা তৈরির কাজ চলছে</div></footer>
+<script>
+function filterProducts(){
+  const q=document.getElementById('search').value.trim().toLowerCase();
+  document.querySelectorAll('#productGrid .card').forEach(card=>{
+    card.style.display=card.dataset.name.toLowerCase().includes(q)?'':'none';
+  });
+}
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')filterProducts()});
+</script>
+</body>
+</html>
